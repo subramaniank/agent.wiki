@@ -1,5 +1,3 @@
-# Welcome to the agent-panel wiki!
-
 ## HOWTO : Set up on local machine and kick-ass!
 ***
 
